@@ -1,1 +1,1 @@
-Ejercicios realizados a lo largo del curso Building AI.
+Proyectos desarrollados en Python.
