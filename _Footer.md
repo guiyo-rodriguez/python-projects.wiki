@@ -1,1 +1,1 @@
-Footer
+Ejercicios realizados a lo largo del curso Building AI.
