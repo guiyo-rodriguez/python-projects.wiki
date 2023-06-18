@@ -3,7 +3,7 @@ En este módulo se encuentran los programas que explican cuáles son los problem
 La regresión lineal nos permite predecir o estimar un valor real en base al previo entrenamiento de un conjunto de features sobre determinado objeto, por ejemplo, el valor de una propiedad en función de sus atributos (superficie, cantidad de baños, distancia al centro comercial, etc).
 
 ### Nearest neighbor
-La regresión lineal también puede utilizarse para clasificar, es decir, para inferir la clase a la que pertenece un determinado individuo. 
+La regresión lineal también puede utilizarse para _clasificar_, es decir, para inferir la clase a la que pertenece un determinado individuo. 
 
 ### Working with text
 El texto también puede ser procesado e interpretado por técnicas de IA.
