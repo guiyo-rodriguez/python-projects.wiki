@@ -7,3 +7,5 @@ La regresión lineal también puede utilizarse para _clasificar_, es decir, para
 
 ### Working with text
 El texto también puede ser procesado e interpretado por técnicas de IA.
+Las palabras de un texto pueden ser vistas como vectores independientes en un espacio multidimensional.
+Los científicos de datos asignan en nombre **corpus** al texto que está compuesto por una secuencia de líneas a las que se le llama **documentos**.
