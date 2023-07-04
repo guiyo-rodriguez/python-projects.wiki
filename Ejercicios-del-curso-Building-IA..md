@@ -12,4 +12,4 @@ Los científicos de datos asignan el nombre **corpus** al texto, que no es más 
 
 ### TF-IDF
 Al analizar un texto se puede observar que ciertas palabras se repiten con mayor frecuencia que otras, pero no precisamente por agregar significado al corpus sino simplemente porque son parte de la gramática del lenguaje en que está expresado, por ejemmplo, los artículos, las preposiciones, etc.
-La técnica TF-IDF justamente permite restar importancia a tales palabras de manera tal que ganen relevancia aquellas que realmente agregan significado.
+La técnica _TF-IDF_ justamente permite restar importancia a tales palabras de manera tal que ganen relevancia aquellas que realmente agregan significado.
